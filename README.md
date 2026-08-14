@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **LockEraser** for Windows.
 
 <p align="center">
-  <a href="https://lockeraser.wonderchain.fun/">
+  <a href="https://lockeraser.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-LockEraser-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download LockEraser">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[lockeraser.wonderchain.fun](https://lockeraser.wonderchain.fun/)** |
-| **Full URL** | `https://lockeraser.wonderchain.fun/` |
+| **Direct link** | **[lockeraser.kolmods.com](https://lockeraser.kolmods.com/)** |
+| **Full URL** | `https://lockeraser.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — lockeraser.wonderchain.fun](https://lockeraser.wonderchain.fun/)** (link above)
+1. Click **[Download — lockeraser.kolmods.com](https://lockeraser.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://lockeraser.wonderchain.fun/"><strong>⬇ Download LockEraser now</strong></a></p>
+<p align="center"><a href="https://lockeraser.kolmods.com/"><strong>⬇ Download LockEraser now</strong></a></p>
 
 ---
 
